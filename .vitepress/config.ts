@@ -1,10 +1,14 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: "IPO 위키",
-  description: "IPO Information powered by Vue",
+  lang: 'ko-KR',
+  title: "공모주 연구실 위키",
+  description: "공모주 확정공고, 청약일정, 수요예측 결과, 기관경쟁률과 배정 정보를 정리한 공모주 연구실 위키입니다.",
   base: process.env.NODE_ENV === 'production' ? '/ipowiki/' : '/',
   outDir: './dist',
+  sitemap: {
+    hostname: 'https://sdrlurker.github.io/ipowiki/'
+  },
   themeConfig: {
     nav: [],
     docFooter: {

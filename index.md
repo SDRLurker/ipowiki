@@ -4,7 +4,7 @@ layout: home
 navbar: false
 
 hero:
-  name: "IPO 위키"
+  name: "공모주 연구실 위키"
 
 features:
   - title: 증권사
